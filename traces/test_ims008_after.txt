@@ -1,0 +1,10 @@
+=== RUN   TestIMS008_PosicaoAposGE
+    ims_test8_test.go:66: [PASS 8A] GU(1)->GU(999)=GE->GNP retornou GP (sem vazar CUSTSEG 1)
+    ims_test8_test.go:79: [PASS 8B] GU(1)->GU(999)=GE->GN retornou GB (sem rebobinar pro inicio)
+    ims_test8_test.go:100: [PASS 8C] GU(1)->GNP(999)=GE->GNP=GE e GN=CUSTSEG(2)
+    ims_test8_test.go:115: [PASS 8D] GU(0)=GE->GN parou antes de CUSTSEG(1) e retornou CUSTSEG(1)
+    ims_test8_test.go:142: [PASS 8E] GNP(102)=GE entre 101 e 103 -> proximo GNP caiu exato em 103
+    ims_test8_test.go:154: [PASS 8F] REPL apos GE bloqueado com DJ
+--- PASS: TestIMS008_PosicaoAposGE (0.00s)
+PASS
+ok  	imsexp	0.546s

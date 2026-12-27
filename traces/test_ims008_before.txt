@@ -1,0 +1,5 @@
+=== RUN   TestIMS008_PosicaoAposGE
+    ims_test8_test.go:60: [8A] GU(1) -> GU(999)="GE" -> GNP(ACCTSEG)="" seg="ACCTSEG" acctId=101
+    ims_test8_test.go:73: [8B] GU(1) -> GU(999)="GE" -> GN()="" seg="CUSTSEG" custId=1
+    ims_test8_test.go:86: [8C] GU(1) -> GNP(999)="GE" -> GNP(ACCTSEG)="" seg="ACCTSEG" acctId=101
+--- PASS: TestIMS008_PosicaoAposGE (0.00s)
